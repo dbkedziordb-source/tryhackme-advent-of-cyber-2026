@@ -1,0 +1,11 @@
+# Local notes and raw laboratory evidence
+private/
+raw-evidence/
+*.zip
+grid_dump
+orders.txt
+.env
+*.pem
+*.key
+.DS_Store
+Thumbs.db
